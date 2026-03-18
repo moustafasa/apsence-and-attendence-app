@@ -14,7 +14,7 @@
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
     "mongoose": "^8.10.1",
-    "next": "^14.2.24",
+    "next": "14.2.35",
     "next-auth": "^5.0.0-beta.25",
     "pusher": "^5.2.0",
     "pusher-js": "8.4.0-rc2",
